@@ -1,0 +1,15 @@
+appointment_id,patient_ref,doctor,department,date,time,duration_min,status,fee_egp
+A101,P101,Dr. Nadia Hassan,general,2025-06-02,09:00,30,completed,350.00
+A102,P102,Dr. Omar Sami,dental,2025-06-02,10:00,45,completed,1200.00
+A103,P103,Dr. Mona Kamal,pediatrics,2025-06-02,11:15,30,scheduled,250.00
+A104,P104,Dr. Youssef Adel,cardiology,2025-06-03,08:00,60,completed,900.00
+A105,P105,Dr. Nadia Hassan,general,2025-06-03,09:30,30,no_show,0.00
+A106,P106,Dr. Omar Sami,dental,2025-06-04,12:00,30,completed,400.00
+A107,P107,Dr. Mona Kamal,pediatrics,2025-06-04,13:00,15,cancelled,150.00
+A108,P108,Dr. Youssef Adel,cardiology,2025-06-05,14:00,45,scheduled,750.00
+A109,P109,Dr. Nadia Hassan,general,2025-06-05,15:30,30,completed,350.00
+A110,P110,Dr. Omar Sami,dental,2025-06-06,16:00,30,no_show,0.00
+A111,P111,Dr. Mona Kamal,pediatrics,2025-06-07,10:00,30,completed,800.00
+A112,P112,Dr. Youssef Adel,cardiology,2025-06-08,11:00,60,scheduled,900.00
+A130,P130,Dr. Nadia Hassan,general,2025-06-08,09:00,30,scheduled,300.00
+A133,P133,Dr. Youssef Adel,cardiology,2025-06-08,12:00,30,scheduled,300.00

@@ -1,0 +1,59 @@
+{
+  "week_start": "2025-06-02",
+  "week_end": "2025-06-08",
+  "rows_read": 33,
+  "valid_rows": 14,
+  "rejected_rows": 19,
+  "reason_counts": {
+    "DOUBLE_BOOKING": 2,
+    "BAD_PATIENT_REF": 2,
+    "UNKNOWN_DEPARTMENT": 1,
+    "MISSING_DOCTOR": 1,
+    "DATE_OUTSIDE_WEEK": 1,
+    "OUTSIDE_HOURS": 2,
+    "BAD_DURATION": 1,
+    "UNKNOWN_STATUS": 1,
+    "BAD_FEE": 3,
+    "DUPLICATE_ID": 1,
+    "BAD_TIME": 2,
+    "BAD_DATE": 1,
+    "MISSING_ID": 1
+  },
+  "appointments_per_date": {
+    "2025-06-02": 3,
+    "2025-06-03": 2,
+    "2025-06-04": 2,
+    "2025-06-05": 2,
+    "2025-06-06": 1,
+    "2025-06-07": 1,
+    "2025-06-08": 3
+  },
+  "appointments_per_doctor": {
+    "Dr. Nadia Hassan": 4,
+    "Dr. Omar Sami": 3,
+    "Dr. Mona Kamal": 3,
+    "Dr. Youssef Adel": 4
+  },
+  "status_counts": {
+    "completed": 6,
+    "scheduled": 5,
+    "no_show": 2,
+    "cancelled": 1
+  },
+  "revenue_by_department": {
+    "cardiology": 900.0,
+    "dental": 1600.0,
+    "general": 700.0,
+    "pediatrics": 800.0
+  },
+  "total_completed_revenue_egp": 4000.0,
+  "unique_patients": 14,
+  "busiest_date": "2025-06-02",
+  "busiest_date_count": 3,
+  "no_show_rate_per_doctor": {
+    "Dr. Mona Kamal": "0.0%",
+    "Dr. Nadia Hassan": "33.3%",
+    "Dr. Omar Sami": "33.3%",
+    "Dr. Youssef Adel": "0.0%"
+  }
+}
