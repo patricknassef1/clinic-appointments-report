@@ -1,0 +1,34 @@
+appointment_id,patient_ref,doctor,department,date,time,duration_min,status,fee_egp
+A101,P101, Dr. Nadia Hassan ,general,2025-06-02,09:00,30,Completed,EGP 350
+A102,P102,Dr. Omar Sami,dental,2025-06-02,10:00,45, completed ,"1,200"
+A103,P103,Dr. Mona Kamal,pediatrics,2025-06-02,11:15,30,scheduled,250
+A104,P104,Dr. Youssef Adel,cardiology,2025-06-03,08:00,60,completed,EGP 900
+A105,P105,Dr. Nadia Hassan,general,2025-06-03,09:30,30,no_show,0
+A106,P106,Dr. Omar Sami,dental,2025-06-04,12:00,30,completed,400
+A107,P107,Dr. Mona Kamal,pediatrics,2025-06-04,13:00,15,cancelled,150
+A108,P108,Dr. Youssef Adel,cardiology,2025-06-05,14:00,45,scheduled,750
+A109,P109,Dr. Nadia Hassan,general,2025-06-05,15:30,30,completed,EGP 350
+A110,P110,Dr. Omar Sami,dental,2025-06-06,16:00,30,no_show,0
+A111,P111,Dr. Mona Kamal,pediatrics,2025-06-07,10:00,30,completed,EGP 800
+A112,P112,Dr. Youssef Adel,cardiology,2025-06-08,11:00,60,scheduled,900
+A130,P130,Dr. Nadia Hassan,general,2025-06-08,09:00,30 min,scheduled,300
+A113,P113,Dr. Nadia Hassan,general,2025-06-02,09:00,30,scheduled,300
+A114,P114,Dr. Omar Sami,dental,2025-06-02,10:00,45,completed,500
+A115,,Dr. Nadia Hassan,general,2025-06-03,09:00,30,scheduled,300
+A116,P116,Dr. Mona Kamal,neurology,2025-06-03,12:00,30,scheduled,300
+A117,P117,,general,2025-06-04,09:00,30,scheduled,300
+A118,P118,Dr. Omar Sami,dental,2025-06-10,10:00,30,scheduled,300
+A119,P119,Dr. Mona Kamal,pediatrics,2025-06-04,00:00,30,scheduled,300
+A120,P120,Dr. Youssef Adel,cardiology,2025-06-05,23:30,30,scheduled,300
+A121,P121,Dr. Nadia Hassan,general,2025-06-05,16:00,90,scheduled,300
+A122,P122,Dr. Omar Sami,dental,2025-06-06,09:00,30,done,300
+A123,P123,Dr. Mona Kamal,pediatrics,2025-06-06,10:00,30,completed,-200
+A124,P124,Dr. Youssef Adel,cardiology,2025-06-06,11:00,30,completed,EGP 0
+A125,P125,Dr. Nadia Hassan,general,2025-06-07,12:00,30,scheduled,abc
+A101,P126,Dr. Mona Kamal,pediatrics,2025-06-07,13:00,30,scheduled,300
+A127,P127,Dr. Youssef Adel,cardiology,2025-06-07,25:00,30,scheduled,300
+A128,P128,Dr. Omar Sami,dental,2025-06-07,14:60,30,scheduled,300
+A129,P129,Dr. Mona Kamal,pediatrics,2025-02-30,10:00,30,scheduled,300
+,P131,Dr. Omar Sami,dental,2025-06-08,10:00,30,scheduled,300
+A132,P132a,Dr. Mona Kamal,pediatrics,2025-06-08,11:00,30,scheduled,300
+A133,P133,Dr. Youssef Adel,cardiology,2025-06-08,12:00,30,scheduled,300

@@ -1,0 +1,15 @@
+appointment_id,patient_ref,doctor,department,date,time,duration_min,status,fee_egp
+A001,P001, Dr. Nadia Hassan ,general,2025-06-02,09:00,30,Completed,EGP 350
+A002,P002,Dr. Omar Sami,dental,2025-06-02,10:00,45, completed ,"1,200"
+A003,P003,Dr. Nadia Hassan,general,2025-06-02,09:00,30,scheduled,300
+A004,P004,Dr. Nadia Hassan,general,2025-06-03,09:00,30,no_show,0
+A005,Sara Ali,Dr. Mona Kamal,pediatrics,2025-06-03,11:00,30,scheduled,250
+A006,P006,Dr. Mona Kamal,pediatrics,2025-06-09,11:00,30,scheduled,250
+A007,P007,Dr. Youssef Adel,cardiology,2025-02-30,12:00,30,done,400
+A001,P008,Dr. Youssef Adel,cardiology,2025-06-04,13:00,30,scheduled,400
+A009,P009,Dr. Nadia Hassan,cardiology,2025-06-05,25:00,30,scheduled,500
+A010,P010,Dr. Omar Sami,dental,2025-06-05,21:00,20,scheduled,500
+A011,P011,Dr. Hala Fouad,pediatrics,2025-06-06,15:00,45,scheduled,EGP 800
+,P012,,general,2025-06-06,15:00,30,scheduled,500
+A013,P013,Dr. Mona Kamal,neurology,2025-06-07,16:00,30,scheduled,500
+A014,P014,Dr. Nadia Hassan,general,2025-06-07,17:00,60,completed,-100
