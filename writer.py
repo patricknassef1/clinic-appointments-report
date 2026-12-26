@@ -110,7 +110,7 @@ def write_text_report(path, report):
         f"Rows read {report['rows_read']} = valid {report['valid_rows']} + "
         f"rejected {report['rejected_rows']} ({status})"
     )
-    with open(path, "w", encoding="utf-8") as handle:
+    with open(path, "w", newline="", encoding="utf-8") as handle:
         handle.write("\n".join(lines) + "\n")
 
 

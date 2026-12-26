@@ -96,6 +96,15 @@ def main():
     report = build_report(len(raw_rows), valid_rows, rejected_rows)
 
     failures = 0
+    edge_raw = load_raw_rows(BASE_DIR / "data" / "edge_fixture.csv")
+    edge_valid, edge_rejected = process_rows([normalise_row(row) for row in edge_raw])
+    failures += check("edge valid IDs", [row["appointment_id"] for row in edge_valid],
+                      ["E001", "E003", "E005", "E010"])
+    failures += check("edge rejection reasons", [(row["appointment_id"], row["reasons"]) for row in edge_rejected],
+                      [("E002", ["OUTSIDE_HOURS"]), ("E004", ["OUTSIDE_HOURS"]),
+                       ("E006", ["DATE_OUTSIDE_WEEK"]), ("E007", ["BAD_FEE"]),
+                       ("E008", ["BAD_FEE"]), ("E008", ["DUPLICATE_ID"]),
+                       (" E011 ", ["BAD_FEE"])])
     failures += check("rows read", report["rows_read"], EXPECTED_ROWS_READ)
     failures += check("valid rows", report["valid_rows"], EXPECTED_VALID)
     failures += check("rejected rows", report["rejected_rows"], EXPECTED_REJECTED)

@@ -70,7 +70,7 @@ def check_time(row):
     hour, minute = int(parts[0]), int(parts[1])
     if hour > 23 or minute > 59:
         return ["BAD_TIME"]
-    if hour < OPENING_HOUR or hour > CLOSING_HOUR:
+    if hour * 60 + minute < OPENING_HOUR * 60 or hour * 60 + minute > CLOSING_HOUR * 60:
         return ["OUTSIDE_HOURS"]
     return []
 
@@ -177,10 +177,12 @@ def process_rows(normalised_rows):
             rejected_rows.append(
                 {
                     "row_number": row["_row_number"],
-                    "appointment_id": row["appointment_id"],
+                    "appointment_id": row.get("_raw_appointment_id", row["appointment_id"]),
                     "reasons": reasons,
                 }
             )
+            if row["appointment_id"]:
+                seen_ids.add(row["appointment_id"])
             continue
         valid_rows.append(converted)
         seen_ids.add(converted["appointment_id"])

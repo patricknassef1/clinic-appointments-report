@@ -14,7 +14,7 @@ invented for the exercise; no real patient data, names or phone numbers appear a
 | # | Rule | Reason code | Example of a bad value |
 |---|---|---|---|
 | 1 | `appointment_id` is required | `MISSING_ID` | (empty) |
-| 2 | `appointment_id` must be unique among accepted rows | `DUPLICATE_ID` | `A001` appearing twice |
+| 2 | `appointment_id` must be unique in input order, including rejected rows | `DUPLICATE_ID` | `A001` appearing twice |
 | 3 | `patient_ref` must be `P` followed by digits | `BAD_PATIENT_REF` | `Sara Ali`, `P12a`, (empty) |
 | 4 | `doctor` is required after cleaning | `MISSING_DOCTOR` | `   ` |
 | 5 | `department` must be general, dental, pediatrics or cardiology | `UNKNOWN_DEPARTMENT` | `neurology` |
@@ -160,6 +160,10 @@ code was run: 14 rows read, 4 valid, 10 rejected, each reason code once, complet
 50.0%, Omar Sami 0.0%, and Hala Fouad `n/a` because she has no completed or no_show rows.
 
 Every line prints PASS, and the script ends with `SUMMARY: all checks PASS`.
+
+`data/edge_fixture.csv` also covers opening and closing times, week boundaries,
+zero completed fees, a repeated ID after an invalid row, a cancelled appointment
+on a booked slot, and preservation of the original ID in rejected output.
 
 ## Debugging story
 

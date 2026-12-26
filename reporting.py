@@ -3,20 +3,27 @@
 Every function here only calculates and returns a value: no printing and
 no file reading, so the numbers can be checked on their own.
 """
-from datetime import date, timedelta
-
-from config import WEEK_END, WEEK_START
+from config import MAX_DAYS_PER_MONTH, WEEK_END, WEEK_START
 
 
 def week_dates():
     """Return every ISO date of the report week, in order."""
-    start = date.fromisoformat(WEEK_START)
-    end = date.fromisoformat(WEEK_END)
+    year, month, day = map(int, WEEK_START.split("-"))
     days = []
-    current = start
-    while current <= end:
-        days.append(current.isoformat())
-        current += timedelta(days=1)
+    while True:
+        current = f"{year:04d}-{month:02d}-{day:02d}"
+        if current > WEEK_END:
+            break
+        days.append(current)
+        day += 1
+        leap = year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)
+        last_day = 28 + int(leap) if month == 2 else MAX_DAYS_PER_MONTH[month]
+        if day > last_day:
+            day = 1
+            month += 1
+            if month > 12:
+                month = 1
+                year += 1
     return days
 
 

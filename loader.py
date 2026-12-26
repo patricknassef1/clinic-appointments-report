@@ -51,6 +51,7 @@ def normalise_row(raw_row):
             cleaned[key] = value
         else:
             cleaned[key] = "" if value is None else str(value).strip()
+    cleaned["_raw_appointment_id"] = raw_row.get("appointment_id", "") or ""
     cleaned["status"] = cleaned.get("status", "").lower()
     cleaned["department"] = cleaned.get("department", "").lower()
     cleaned["doctor"] = " ".join(cleaned.get("doctor", "").split()).title()

@@ -1,0 +1,12 @@
+appointment_id,patient_ref,doctor,department,date,time,duration_min,status,fee_egp
+E001,P101,Dr. Test One,general,2025-06-02,08:00,30,scheduled,100
+E002,P102,Dr. Test Two,general,2025-06-02,07:59,30,scheduled,100
+E003,P103,Dr. Test Three,general,2025-06-02,20:00,30,scheduled,100
+E004,P104,Dr. Test Four,general,2025-06-02,20:01,30,scheduled,100
+E005,P105,Dr. Test Five,general,2025-06-08,12:00,30,scheduled,100
+E006,P106,Dr. Test Six,general,2025-06-01,12:00,30,scheduled,100
+E007,P107,Dr. Test Seven,general,2025-06-03,12:00,30,completed,0
+E008,P108,Dr. Test Eight,general,2025-06-03,13:00,30,completed,0
+E008,P109,Dr. Test Nine,general,2025-06-03,14:00,30,scheduled,100
+E010,P110,Dr. Test One,general,2025-06-02,08:00,30,cancelled,0
+ E011 ,P111,Dr. Test Eleven,general,2025-06-03,15:00,30,completed,0
